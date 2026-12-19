@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Scoring rules - Caption checker</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="bar"><span class="brand">Caption checker</span>
+<nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="checker.html">Checker</a></li><li><a href="guide.html">Guide</a></li><li><a href="rules.html" aria-current="page">Scoring rules</a></li><li><a href="about.html">About</a></li></ul></nav></div></header>
+<main id="main" tabindex="-1">
+<h1>Scoring rules</h1><p class="lead">An error is <strong>major</strong> if it could seriously affect someone's understanding of the captions.</p>
+<section><h2>Major, minor or not counted</h2><div class="wrap"><table><thead><tr><th scope="col">Score</th><th scope="col">What counts</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><th scope="row">Major, 2 points</th><td>A wrong word that changes the meaning</td><td>increase &rarr; in Greece</td></tr>
+<tr><th scope="row">Major, 2 points</th><td>A wrong name or subject term</td><td>chlorophyll &rarr; chloroform</td></tr>
+<tr><th scope="row">Major, 2 points</th><td>Missing words that change the meaning</td><td>"not" is missing</td></tr>
+<tr><th scope="row">Minor, 1 point</th><td>Filler words</td><td>um, uh, er, you know</td></tr>
+<tr><th scope="row">Minor, 1 point</th><td>Repeated words that are not for emphasis</td><td>it's, it's, it's</td></tr>
+<tr><th scope="row">Minor, 1 point</th><td>Small words that do not change the meaning</td><td>a missing "a"</td></tr>
+<tr><th scope="row">Not counted</th><td>The same meaning written another way</td><td>he's and he is, dropdown and drop down</td></tr>
+<tr><th scope="row">Not counted</th><td>Punctuation, capital letters, speaker names and timings</td><td>a missing comma</td></tr></tbody></table></div>
+<p>If you are not sure, mark it as major and ask a second person.</p></section>
+<section><h2>How the checker guesses</h2><ul>
+<li><strong>Wrong words:</strong> major, unless both are small words or they are forms of the same word.</li>
+<li><strong>Missing words:</strong> major if it is a content word, a number or "not". It marks too many of these as major, so check them carefully.</li>
+<li><strong>Extra words:</strong> minor, unless it is a number or "not".</li></ul>
+<p>These are fixed rules. The same files always give the same result.</p></section>
+<section id="scores"><h2>What the scores mean</h2>
+<h3>WER (word error rate)</h3><p>Wrong, missing and extra words, divided by the number of words in the master.</p>
+<h3>Weighted error rate</h3><p>The same, but major errors count twice. It is not a percentage of wrong words.</p>
+<h3>WER without fillers</h3><p>Leaves out fillers and repeated words. Use it to see how well a service recognises speech.</p>
+<h3>Major errors per 1,000 words</h3><p>How often a reader meets a mistake that could mislead them. Review the errors before you use this score.</p></section>
+</main>
+<footer><p>Prototype, version 1.12.26. Not an official University service. <a href="accessibility.html">Accessibility statement</a>. Contact: <a href="mailto:h.nguyen8@lancaster.ac.uk">h.nguyen8@lancaster.ac.uk</a></p></footer>
+</body>
+</html>
